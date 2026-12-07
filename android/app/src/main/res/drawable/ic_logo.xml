@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo de TurismoApp para la pantalla de arranque (retícula 64, sin fondo). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp" android:height="128dp"
+    android:viewportWidth="64" android:viewportHeight="64">
+    <path android:fillColor="#A83636" android:pathData="M18,0H46A18,18 0 0,1 64,18V46A18,18 0 0,1 46,64H18A18,18 0 0,1 0,46V18A18,18 0 0,1 18,0Z"/>
+    <group android:translateX="2" android:translateY="-1">
+        <path android:fillColor="#FFFFFF" android:pathData="M11.6,53.2 a2.9,2.9 0 1,0 5.8,0 a2.9,2.9 0 1,0 -5.8,0 M19,54.6 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 M24.6,54.3 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 M29.7,52.7 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0"/>
+        <path android:fillColor="#C9A24A" android:pathData="M35,50C35,50 21,36.5 21,24A14,14 0 0,1 49,24C49,36.5 35,50 35,50Z"/>
+        <path android:fillColor="#6B2427" android:pathData="M26,22.6L35,16L44,22.6ZM26.6,23.6H43.4V25.4H26.6ZM28.3,26.3H30.9V32H28.3ZM33.7,26.3H36.3V32H33.7ZM39.1,26.3H41.7V32H39.1ZM26,32.9H44V35H26Z"/>
+    </group>
+</vector>

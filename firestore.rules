@@ -1,0 +1,23 @@
+rules_version = '2';
+// Security Rules de TurismoApp (RNF3): la app solo LEE el catálogo y solo
+// AGREGA eventos de uso anónimos. Nadie puede modificar el catálogo desde la app;
+// se administra desde la consola de Firebase.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /sitios/{id} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /etiquetas/{id} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /eventos/{id} {
+      allow read, update, delete: if false;
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasOnly(['tipo', 'sitio', 'fecha'])
+        && request.resource.data.tipo is string
+        && request.resource.data.tipo.size() <= 40;
+    }
+  }
+}

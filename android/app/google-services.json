@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "536103661744",
+    "project_id": "turismoapp-cucuta",
+    "storage_bucket": "turismoapp-cucuta.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:536103661744:android:fa71dec83e7e1cf264cb75",
+        "android_client_info": {
+          "package_name": "co.edu.unipamplona.turismo_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCovMyb4GU9j-Dp-n_EmrMS671hzLaElr8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

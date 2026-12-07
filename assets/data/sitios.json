@@ -1,0 +1,339 @@
+{
+  "_nota": "Catálogo de TurismoApp (versión prototipo). Datos tomados de las fuentes citadas en cada ficha el 2026-12-06. Coordenadas aproximadas: confirmar en OpenStreetMap. Imágenes: Wikimedia Commons, cargadas desde la web; verificar autor y licencia de cada archivo antes de la entrega final. 'horarioApertura' (opcional) usa días 1=lunes…7=domingo y horas HH:MM; sin él, el motor asume que el sitio está abierto. Este mismo JSON sirve para poblar la colección 'sitios' de Cloud Firestore.",
+  "fechaConsultaPorDefecto": "2026-12-06",
+  "sitios": [
+    {
+      "id": "parque-santander",
+      "nombre": "Parque Santander",
+      "nombreCorto": "Parque Santander",
+      "etiquetas": [
+        "historia",
+        "naturaleza"
+      ],
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Parque%20Santander%20C%C3%BAcuta.JPG?width=900",
+      "imagenCredito": "Wikimedia Commons · «Parque Santander Cúcuta.JPG»",
+      "imagenAlt": {
+        "es": "Parque Santander de Cúcuta, plaza arbolada con la estatua del general Santander",
+        "en": "Santander Park in Cúcuta, a tree-lined square with General Santander's statue"
+      },
+      "descripcion": {
+        "es": "Plaza principal de la ciudad y punto de encuentro para iniciar recorridos a pie por el centro histórico.",
+        "en": "The city's main square and a meeting point for walking tours of the historic center."
+      },
+      "historia": {
+        "es": "Ocupa el lugar de la antigua plaza mayor de San José de Guasimales, escenario de los grandes acontecimientos y espectáculos públicos de la ciudad. En su centro está la estatua en bronce del general Francisco de Paula Santander, nacido en esta región, inaugurada el 5 de agosto de 1890 y obra de un escultor alemán.",
+        "en": "It stands on the site of the old main square of San José de Guasimales, the stage for the city's major events and public shows. At its center is the bronze statue of General Francisco de Paula Santander, a native of the region, unveiled on 5 August 1890 and made by a German sculptor."
+      },
+      "horario": {
+        "es": "Espacio público abierto todo el día",
+        "en": "Public space, open all day"
+      },
+      "direccion": "Entre avenidas 5.ª y 6.ª y calles 10 y 11, centro",
+      "fuente": "Wikipedia, «Santander Park» (en.wikipedia.org); Procolombia, «Cúcuta: una ciudad fronteriza llena de belleza e historia», colombia.travel/es/cucuta",
+      "fechaConsulta": "2026-12-06",
+      "duracionVisita": 15,
+      "ubicacion": {
+        "lat": 7.88912,
+        "lng": -72.50468
+      }
+    },
+    {
+      "id": "catedral-san-jose",
+      "nombre": "Catedral de San José",
+      "nombreCorto": "Catedral",
+      "etiquetas": [
+        "religioso",
+        "arquitectura",
+        "historia"
+      ],
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Catedral%20de%20San%20Jos%C3%A9%20de%20C%C3%BAcuta.jpg?width=900",
+      "imagenCredito": "Wikimedia Commons · «Catedral de San José de Cúcuta.jpg»",
+      "imagenAlt": {
+        "es": "Fachada de la Catedral de San José de Cúcuta",
+        "en": "Façade of the Cathedral of Saint Joseph in Cúcuta"
+      },
+      "descripcion": {
+        "es": "Templo principal de la diócesis de Cúcuta, frente al Parque Santander, con fachada neoclásica y vitrales importados.",
+        "en": "The main church of the Diocese of Cúcuta, facing Santander Park, with a neoclassical façade and imported stained glass."
+      },
+      "historia": {
+        "es": "La parroquia se creó el 9 de marzo de 1734. El templo fue destruido por el terremoto de 1875 y su reconstrucción se retrasó por problemas económicos y conflictos políticos; la obra nueva empezó en 1905 con el párroco Demetrio Mendoza. Su órgano se inauguró el 19 de marzo de 1920 y el templo fue consagrado como catedral de la diócesis el 29 de mayo de 1959.",
+        "en": "The parish was created on 9 March 1734. The church was destroyed by the 1875 earthquake and its rebuilding was delayed by economic problems and political conflict; new construction began in 1905 under parish priest Demetrio Mendoza. Its organ was opened on 19 March 1920, and the church was consecrated as the diocese's cathedral on 29 May 1959."
+      },
+      "horario": null,
+      "direccion": "Frente al Parque Santander, centro",
+      "fuente": "Wikipedia, «Cathedral of Cúcuta» (en.wikipedia.org); Procolombia, «Cúcuta: una ciudad fronteriza llena de belleza e historia», colombia.travel/es/cucuta",
+      "fechaConsulta": "2026-12-06",
+      "duracionVisita": 25,
+      "ubicacion": {
+        "lat": 7.8888,
+        "lng": -72.50385
+      }
+    },
+    {
+      "id": "torre-del-reloj",
+      "nombre": "Torre del Reloj",
+      "nombreCorto": "Torre del Reloj",
+      "etiquetas": [
+        "historia",
+        "arquitectura",
+        "cultura"
+      ],
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Torre%20del%20Reloj%20C%C3%BAcuta%20NS.jpg?width=900",
+      "imagenCredito": "Wikimedia Commons · «Torre del Reloj Cúcuta NS.jpg»",
+      "imagenAlt": {
+        "es": "Torre del Reloj de Cúcuta",
+        "en": "Clock Tower of Cúcuta"
+      },
+      "descripcion": {
+        "es": "Torre emblemática y centro cultural: sus campanas tocan melodías del Himno Nacional al dar las horas y acoge exposiciones y actos culturales.",
+        "en": "An emblematic tower and cultural center: its bells play melodies from the National Anthem on the hour, and it hosts exhibitions and cultural events."
+      },
+      "historia": {
+        "es": "Durante el terremoto del 18 de mayo de 1875 la antigua torre del reloj se vino al suelo y marcó el momento de la destrucción de la ciudad. La torre actual fue declarada Bien de Interés Cultural de Carácter Nacional en 1982.",
+        "en": "During the earthquake of 18 May 1875 the old clock tower collapsed, marking the moment the city was destroyed. The present tower was declared a National Asset of Cultural Interest in 1982."
+      },
+      "horario": null,
+      "direccion": null,
+      "fuente": "Procolombia, «Cúcuta: una ciudad fronteriza llena de belleza e historia», colombia.travel/es/cucuta; El Espectador, guía de viaje de Cúcuta",
+      "fechaConsulta": "2026-12-06",
+      "duracionVisita": 20,
+      "ubicacion": {
+        "lat": 7.8915,
+        "lng": -72.503
+      }
+    },
+    {
+      "id": "quinta-teresa",
+      "nombre": "Quinta Teresa",
+      "nombreCorto": "Quinta Teresa",
+      "etiquetas": [
+        "arquitectura",
+        "historia",
+        "cultura"
+      ],
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa%20Quinta%20Teresa%20por%20dentro.jpeg?width=900",
+      "imagenCredito": "Wikimedia Commons · «Casa Quinta Teresa por dentro.jpeg»",
+      "imagenAlt": {
+        "es": "Interior de la Quinta Teresa en Cúcuta",
+        "en": "Interior of Quinta Teresa in Cúcuta"
+      },
+      "descripcion": {
+        "es": "Casona republicana restaurada, hoy espacio para las artes, la cultura y la paz.",
+        "en": "A restored Republican-era mansion, now a space for the arts, culture and peace."
+      },
+      "historia": {
+        "es": "Construida en 1893 por encargo del banquero y comerciante Cristian Andresen Möller como vivienda para él y su esposa, Teresa Briceño, de quien toma el nombre. En 1926 pasó al departamento y funcionó como el colegio Sagrado Corazón de Jesús hasta 2006. Es ejemplo de la reconstrucción tras el terremoto de 1875, con muros de bahareque y pilares de madera. Fue declarada Monumento Nacional en 1996 (Decreto 2007) y reabrió en 2015 tras su restauración.",
+        "en": "Built in 1893 for banker and merchant Cristian Andresen Möller as a home for himself and his wife, Teresa Briceño, after whom it is named. In 1926 it passed to the department and housed the Sagrado Corazón de Jesús school until 2006. It exemplifies the rebuilding after the 1875 earthquake, with wattle-and-daub walls and wooden pillars. It was declared a National Monument in 1996 (Decree 2007) and reopened in 2015 after restoration."
+      },
+      "horario": null,
+      "direccion": "Avenidas 3.ª y 4.ª con calles 15 y 16",
+      "fuente": "Radio Nacional de Colombia (RTVC), «La Quinta Teresa de Cúcuta vuelve a vivir», radionacional.co",
+      "fechaConsulta": "2026-12-06",
+      "duracionVisita": 30,
+      "ubicacion": {
+        "lat": 7.8922,
+        "lng": -72.5002
+      }
+    },
+    {
+      "id": "biblioteca-julio-perez-ferrero",
+      "nombre": "Biblioteca Pública Julio Pérez Ferrero",
+      "nombreCorto": "Biblioteca J. Pérez Ferrero",
+      "etiquetas": [
+        "cultura",
+        "historia"
+      ],
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Biblioteca%20P%C3%BAblica%20Julio%20P%C3%A9rez%20Ferrero.JPG?width=900",
+      "imagenCredito": "Wikimedia Commons · «Biblioteca Pública Julio Pérez Ferrero.JPG»",
+      "imagenAlt": {
+        "es": "Fachada de la Biblioteca Pública Julio Pérez Ferrero",
+        "en": "Façade of the Julio Pérez Ferrero Public Library"
+      },
+      "descripcion": {
+        "es": "Biblioteca pública departamental, centro de lectura y vida cultural de la ciudad.",
+        "en": "The departmental public library, a hub for reading and cultural life in the city."
+      },
+      "historia": {
+        "es": "Fundada por la Ordenanza 45 de 1919 e inaugurada el 7 de agosto de 1919, en el centenario de la Batalla de Boyacá; al principio funcionó en el Palacio de la Gobernación. En 1927 tomó el nombre de su fundador, Julio Pérez Ferrero, Secretario de Instrucción Pública. Tras años sin sede propia, ocupó un edificio en 1954 y se trasladó a su sede actual el 23 de septiembre de 1987.",
+        "en": "Founded by Ordinance 45 of 1919 and opened on 7 August 1919, the centenary of the Battle of Boyacá; it first operated in the Government Palace. In 1927 it took the name of its founder, Julio Pérez Ferrero, Secretary of Public Instruction. After years without its own building, it moved into one in 1954 and to its current home on 23 September 1987."
+      },
+      "horario": null,
+      "direccion": "Calle 5.ª N.º 2-24, frente al parque Eduardo Cote Lamus",
+      "fuente": "Wikipedia, «Biblioteca pública Julio Pérez Ferrero» (es.wikipedia.org)",
+      "fechaConsulta": "2026-12-06",
+      "duracionVisita": 25,
+      "ubicacion": {
+        "lat": 7.8856,
+        "lng": -72.5075
+      }
+    },
+    {
+      "id": "palacio-gobernacion",
+      "nombre": "Palacio de la Gobernación (Cúpula Chata)",
+      "nombreCorto": "Cúpula Chata",
+      "etiquetas": [
+        "arquitectura",
+        "historia"
+      ],
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Edificio%20de%20la%20gobernaci%C3%B3n%20de%20Norte%20de%20Santander%2C%20Colombia.jpg?width=900",
+      "imagenCredito": "Wikimedia Commons · «Edificio de la gobernación de Norte de Santander, Colombia.jpg»",
+      "imagenAlt": {
+        "es": "Edificio de la Gobernación de Norte de Santander",
+        "en": "Norte de Santander Government Palace"
+      },
+      "descripcion": {
+        "es": "Sede del gobierno departamental, conocida como el «Palacio de la Cúpula Chata».",
+        "en": "Seat of the departmental government, known as the “Flat Dome Palace”."
+      },
+      "historia": {
+        "es": "Construido entre 1914 y 1919 según el proyecto del ingeniero Marco A. Gómez. La cúpula original iba a ser elíptica, pero los fabricantes la cambiaron por la cúpula chata, despachada desde Nueva York en 1915. Un incendio en 1989 destruyó sus estructuras de madera; fue restaurado entre 1990 y 1993. Es Bien de Interés Cultural de Ámbito Nacional desde 2005.",
+        "en": "Built between 1914 and 1919 to a design by engineer Marco A. Gómez. The dome was meant to be elliptical, but the makers replaced it with the flat dome, shipped from New York in 1915. A fire in 1989 destroyed its wooden structures; it was restored between 1990 and 1993. It has been a National Asset of Cultural Interest since 2005."
+      },
+      "horario": null,
+      "direccion": "Avenida 5.ª con calle 14 (Cúpula Chata), centro",
+      "fuente": "Wikipedia, «Palacio de la Gobernación de Norte de Santander» (es.wikipedia.org); Procolombia, «Cúcuta: una ciudad fronteriza llena de belleza e historia», colombia.travel/es/cucuta",
+      "fechaConsulta": "2026-12-06",
+      "duracionVisita": 20,
+      "ubicacion": {
+        "lat": 7.8923,
+        "lng": -72.5044
+      }
+    },
+    {
+      "id": "cristo-rey",
+      "nombre": "Monumento a Cristo Rey",
+      "nombreCorto": "Cristo Rey",
+      "etiquetas": [
+        "religioso",
+        "naturaleza",
+        "historia"
+      ],
+      "imagen": "https://cucuta.gov.co/wp-content/uploads/2026/08/CRISTO-REY-4-768x1024.webp",
+      "imagenCredito": "Alcaldía de San José de Cúcuta · Secretaría de Prensa",
+      "imagenAlt": {
+        "es": "Monumento a Cristo Rey sobre la ciudad de Cúcuta",
+        "en": "Christ the King monument above the city of Cúcuta"
+      },
+      "descripcion": {
+        "es": "Monumento religioso que se eleva sobre la ciudad; su parque renovado cuenta con un mirador moderno sobre el área metropolitana.",
+        "en": "A religious monument rising above the city; its renovated park has a modern lookout over the metropolitan area."
+      },
+      "historia": {
+        "es": "Su origen es una cruz de madera bendecida por el padre Manuel Calderón en el antiguo Cerro de la Santa Cruz. El padre Daniel Jordán Contreras y un grupo de mujeres de la ciudad impulsaron el proyecto, financiado con aportes de cientos de familias, y la construcción comenzó en 1947 bajo la dirección del escultor Marco León Mariño. Hoy es lugar de encuentro familiar, contemplación, eventos culturales y turismo.",
+        "en": "It began as a wooden cross blessed by Father Manuel Calderón on the old Cerro de la Santa Cruz. Father Daniel Jordán Contreras and a group of local women promoted the project, funded by hundreds of families, and construction began in 1947 under sculptor Marco León Mariño. Today it is a place for family gatherings, contemplation, cultural events and tourism."
+      },
+      "horario": null,
+      "direccion": null,
+      "fuente": "Alcaldía de San José de Cúcuta, «Cristo Rey de Cúcuta: un símbolo de fe, historia y turismo» (agosto de 2026), cucuta.gov.co",
+      "fechaConsulta": "2026-12-06",
+      "duracionVisita": 40,
+      "ubicacion": {
+        "lat": 7.8975,
+        "lng": -72.5125
+      }
+    },
+    {
+      "id": "parque-la-victoria",
+      "nombre": "Parque La Victoria (Parque Colón)",
+      "nombreCorto": "Parque La Victoria",
+      "etiquetas": [
+        "historia",
+        "naturaleza",
+        "cultura"
+      ],
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Estatua%20La%20Victoria%20PC%20%2C%20C%C3%BAcuta%20NS.jpg?width=900",
+      "imagenCredito": "Wikimedia Commons · «Estatua La Victoria PC, Cúcuta NS.jpg» (EEIM, CC BY-SA 4.0)",
+      "imagenAlt": {
+        "es": "Columna con la estatua de la Victoria en el Parque La Victoria de Cúcuta",
+        "en": "Column with the Victory statue in La Victoria Park, Cúcuta"
+      },
+      "descripcion": {
+        "es": "Parque arborizado del barrio La Playa, junto a la Biblioteca Julio Pérez Ferrero, con la columna y la estatua de la Victoria en su centro.",
+        "en": "A tree-lined park in the La Playa neighborhood, next to the Julio Pérez Ferrero Library, with the Victory column and statue at its center."
+      },
+      "historia": {
+        "es": "Sus árboles se sembraron en 1899 y el parque, entonces llamado Cristóbal Colón, se inauguró en 1910. En 1919 la Gobernación le dio el nombre de La Victoria para conmemorar el primer centenario de la Batalla de Boyacá; ese año se levantaron la columna, obra del maestro Crisanto Ramírez, y la estatua de la Victoria, del escultor cucuteño Olinto Marcucci.",
+        "en": "Its trees were planted in 1899 and the park, then called Cristóbal Colón, opened in 1910. In 1919 the departmental government renamed it La Victoria to mark the first centenary of the Battle of Boyacá; that year the column, by master builder Crisanto Ramírez, and the Victory statue, by Cúcuta-born sculptor Olinto Marcucci, were erected."
+      },
+      "horario": {
+        "es": "Espacio público abierto todo el día",
+        "en": "Public space, open all day"
+      },
+      "direccion": "Entre calles 12 y 13 y avenidas 2.ª y 3.ª, barrio La Playa",
+      "fuente": "Wikipedia, «Parque Colón (Cúcuta)» (es.wikipedia.org); Alcaldía de Cúcuta, «Redescubre la historia de Cúcuta con las Rutas Históricas», cucuta.gov.co",
+      "fechaConsulta": "2026-12-06",
+      "duracionVisita": 15,
+      "ubicacion": {
+        "lat": 7.88485,
+        "lng": -72.50081
+      }
+    },
+    {
+      "id": "casa-natal-santander",
+      "nombre": "Casa Natal del General Santander",
+      "nombreCorto": "Casa de Santander",
+      "etiquetas": [
+        "historia",
+        "arquitectura",
+        "cultura"
+      ],
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Casa%20Museo%20Del%20General%20Santander.JPG?width=900",
+      "imagenCredito": "Wikimedia Commons · «Casa Museo Del General Santander.JPG» (Ruben Valero, CC BY-SA 3.0)",
+      "imagenAlt": {
+        "es": "Casa colonial de techo de teja donde nació Francisco de Paula Santander, en Villa del Rosario",
+        "en": "Colonial tile-roofed house where Francisco de Paula Santander was born, in Villa del Rosario"
+      },
+      "descripcion": {
+        "es": "Casa museo en el Parque Grancolombiano de Villa del Rosario (área metropolitana de Cúcuta), donde nació el general Francisco de Paula Santander.",
+        "en": "A house museum in the Gran Colombia Park in Villa del Rosario (Cúcuta metropolitan area), where General Francisco de Paula Santander was born."
+      },
+      "historia": {
+        "es": "Conocida como la Casa del Altillo, en ella nació Francisco de Paula Santander el 2 de abril de 1792 y vivió hasta los 13 años, cuando viajó a estudiar a Santafé de Bogotá. Hoy es un museo que conserva objetos y prendas que le pertenecieron. Fue declarada Monumento Nacional por la Ley 164 del 30 de diciembre de 1959.",
+        "en": "Known as the Casa del Altillo, it is where Francisco de Paula Santander was born on 2 April 1792 and lived until the age of 13, when he left to study in Santafé de Bogotá. Today it is a museum that keeps objects and clothing that belonged to him. It was declared a National Monument by Law 164 of 30 December 1959."
+      },
+      "horario": null,
+      "direccion": "Autopista Internacional vía San Antonio, km 6, Parque Grancolombiano, Villa del Rosario",
+      "fuente": "Wikipedia, «Casa del General Santander» (es.wikipedia.org) y «Casa Natal del General Santander» (en.wikipedia.org); Alcaldía de Cúcuta, «Cúcuta vive su legado: las Rutas Históricas…», cucuta.gov.co",
+      "fechaConsulta": "2026-12-06",
+      "duracionVisita": 30,
+      "ubicacion": {
+        "lat": 7.83338,
+        "lng": -72.46202
+      }
+    },
+    {
+      "id": "templo-historico",
+      "nombre": "Templo Histórico de Cúcuta",
+      "nombreCorto": "Templo Histórico",
+      "etiquetas": [
+        "historia",
+        "religioso",
+        "arquitectura"
+      ],
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Templo%20Hist%C3%B3rico%20C%C3%BAcuta.jpg?width=900",
+      "imagenCredito": "Wikimedia Commons · «Templo Histórico Cúcuta.jpg» (Qwerty2, CC BY-SA 3.0)",
+      "imagenAlt": {
+        "es": "Ruinas de piedra del Templo Histórico con su cúpula, en Villa del Rosario",
+        "en": "Stone ruins of the Historic Temple with its dome, in Villa del Rosario"
+      },
+      "descripcion": {
+        "es": "Ruinas del templo donde sesionó el Congreso de 1821, que creó la República de Colombia. Está en el Parque Grancolombiano de Villa del Rosario, junto a la Casa de Santander.",
+        "en": "Ruins of the church where the 1821 Congress met and created the Republic of Colombia. It stands in the Gran Colombia Park in Villa del Rosario, next to Santander's house."
+      },
+      "historia": {
+        "es": "Se empezó a construir a finales del siglo XVIII. En 1821 sesionó allí el Congreso que redactó la Constitución con la que nació la República de Colombia (la Gran Colombia). El terremoto de 1875 lo destruyó; el sacerdote Manuel María Lizardo inició su reconstrucción en 1886 y levantó la cúpula que hoy lo identifica. Es Monumento Nacional desde 1935.",
+        "en": "Construction began in the late 18th century. In 1821 the Congress that drafted the Constitution creating the Republic of Colombia (Gran Colombia) met here. The 1875 earthquake destroyed it; priest Manuel María Lizardo began rebuilding it in 1886 and raised the dome that identifies it today. It has been a National Monument since 1935."
+      },
+      "horario": null,
+      "direccion": "Autopista Internacional, Parque Grancolombiano, Villa del Rosario",
+      "fuente": "Wikipedia, «Monumento Nacional Templo Histórico» (es.wikipedia.org) y «Historic church of Cúcuta» (en.wikipedia.org)",
+      "fechaConsulta": "2026-12-06",
+      "duracionVisita": 30,
+      "ubicacion": {
+        "lat": 7.82949,
+        "lng": -72.46261
+      }
+    }
+  ]
+}

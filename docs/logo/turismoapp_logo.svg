@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Logotipo de TurismoApp · Rutas patrimoniales de San José de Cúcuta.
+  Concepto: un pin de ubicación dorado que lleva dentro un pórtico (frontón y columnas, símbolo
+  universal del patrimonio y de los edificios históricos del centro de Cúcuta) y una ruta punteada a pie que llega hasta él.
+  Retícula 64 × 64. Colores de lib/theme/colors.dart:
+    ladrillo #A83636 · vino #6B2427 · dorado #C9A24A · blanco #FFFFFF
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512">
+  <rect width="64" height="64" rx="18" fill="#A83636"/>
+  <g transform="translate(2 -1)">
+    <!-- Ruta a pie -->
+    <circle cx="14.5" cy="53.2" r="2.9" fill="#FFFFFF"/>
+    <circle cx="20.6" cy="54.6" r="1.6" fill="#FFFFFF"/>
+    <circle cx="26.2" cy="54.3" r="1.6" fill="#FFFFFF"/>
+    <circle cx="31.3" cy="52.7" r="1.6" fill="#FFFFFF"/>
+    <!-- Pin -->
+    <path d="M35 50C35 50 21 36.5 21 24A14 14 0 0 1 49 24C49 36.5 35 50 35 50Z" fill="#C9A24A"/>
+    <!-- Pórtico patrimonial: frontón, cornisa, tres columnas y basamento -->
+    <path fill="#6B2427" d="M26 22.6L35 16L44 22.6ZM26.6 23.6H43.4V25.4H26.6ZM28.3 26.3H30.9V32H28.3ZM33.7 26.3H36.3V32H33.7ZM39.1 26.3H41.7V32H39.1ZM26 32.9H44V35H26Z"/>  </g></svg>

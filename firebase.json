@@ -1,0 +1,1 @@
+{"firestore":{"rules":"firestore.rules"},"flutter":{"platforms":{"android":{"default":{"projectId":"turismoapp-cucuta","appId":"1:536103661744:android:fa71dec83e7e1cf264cb75","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"turismoapp-cucuta","configurations":{"android":"1:536103661744:android:fa71dec83e7e1cf264cb75"}}}}}}
