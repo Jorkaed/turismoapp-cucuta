@@ -28,7 +28,7 @@ La interfaz reproduce el prototipo de Figma Make **"TurismoApp Rutas Patrimonial
 8. **Ajustes**: idioma, "Simular sin conexión", información guardada, historial, acerca de, reiniciar demostración.
 9. **Historial**: rutas hechas (completadas o no) y sitios visitados con fecha y hora. Se registra al pulsar "Llegué" en cada parada y se guarda solo en el teléfono.
 
-## Capturas (Android, v1.0.0)
+## Capturas (Android, v1.0.1)
 
 | Bienvenida | Inicio | Ficha del sitio | Cuestionario |
 |---|---|---|---|
