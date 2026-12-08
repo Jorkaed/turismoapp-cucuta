@@ -52,7 +52,7 @@ class HistoryScreen extends StatelessWidget {
                   child: Text(h.title, style: txt(22, weight: FontWeight.w700)),
                 ),
                 if (visits.isNotEmpty || routes.isNotEmpty)
-                  AppIconButton(icon: Symbols.delete_rounded, label: h.clear, onPressed: app.clearHistory),
+                  AppIconButton(icon: Symbols.delete_rounded, label: h.clear, onPressed: () => confirmClearHistory(context)),
               ],
             ),
           ),
@@ -235,4 +235,30 @@ class _Empty extends StatelessWidget {
       ],
     ),
   );
+}
+
+/// Pide confirmación antes de borrar el historial (aviso estándar de Android).
+Future<void> confirmClearHistory(BuildContext context) async {
+  final app = context.app;
+  final h = app.h;
+  final ok = await showDialog<bool>(
+    context: context,
+    builder: (ctx) => AlertDialog(
+      backgroundColor: Colors.white,
+      title: Text(h.clearConfirmTitle, style: txt(20, weight: FontWeight.w700)),
+      content: Text(h.clearConfirmText, style: txt(14, color: AppColors.inkMuted, height: 20 / 14)),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.of(ctx).pop(false),
+          child: Text(h.clearConfirmCancel, style: txt(14, weight: FontWeight.w600, color: AppColors.brick)),
+        ),
+        FilledButton(
+          style: FilledButton.styleFrom(backgroundColor: AppColors.brick, foregroundColor: Colors.white),
+          onPressed: () => Navigator.of(ctx).pop(true),
+          child: Text(h.clearConfirmOk, style: txt(14, weight: FontWeight.w600, color: Colors.white)),
+        ),
+      ],
+    ),
+  );
+  if (ok == true) await app.clearHistory();
 }

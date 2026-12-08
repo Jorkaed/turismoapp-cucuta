@@ -28,6 +28,18 @@ La interfaz reproduce el prototipo de Figma Make **"TurismoApp Rutas Patrimonial
 8. **Ajustes**: idioma, "Simular sin conexión", información guardada, historial, acerca de, reiniciar demostración.
 9. **Historial**: rutas hechas (completadas o no) y sitios visitados con fecha y hora. Se registra al pulsar "Llegué" en cada parada y se guarda solo en el teléfono.
 
+## Capturas (Android, v1.0.0)
+
+| Bienvenida | Inicio | Ficha del sitio | Cuestionario |
+|---|---|---|---|
+| <img src="docs/capturas/01_bienvenida.jpg" width="180"> | <img src="docs/capturas/02_inicio.jpg" width="180"> | <img src="docs/capturas/03_ficha.jpg" width="180"> | <img src="docs/capturas/04_cuestionario.jpg" width="180"> |
+
+| Mi ruta | Explorar | Explorar (cuadrícula) | Ajustes |
+|---|---|---|---|
+| <img src="docs/capturas/05_mi_ruta.jpg" width="180"> | <img src="docs/capturas/07_explorar_lista.jpg" width="180"> | <img src="docs/capturas/07b_explorar_cuadricula.jpg" width="180"> | <img src="docs/capturas/08_ajustes.jpg" width="180"> |
+
+Tomadas en un Motorola edge 60 fusion con Android 16.
+
 ## Requisitos cubiertos
 
 | Código | Dónde |
@@ -105,7 +117,10 @@ sitio (id PK, nombre, etiquetas)
 ruta  (id PK, fecha_creacion, intereses, duracion, compania, ritmo, punto_partida,
        paradas_planeadas, completada, fecha_fin)
 visita(id PK, sitio_id FK→sitio, ruta_id FK→ruta, fecha_hora, orden)
+insignia(id PK, fecha_desbloqueo)   -- desde la versión 2 del esquema
 ```
+
+El script equivalente, con los 10 sitios del catálogo y consultas de referencia, está en [`database/turismoapp_historial.sql`](database/turismoapp_historial.sql). «Borrar historial» pide confirmación antes de borrar rutas y visitas (las insignias se conservan).
 
 No requiere cuenta ni conexión y no sale del dispositivo (RNF1, RNF2, Ley 1581). El catálogo público sigue en `sitios.json`/Firestore; el historial privado vive en SQLite.
 

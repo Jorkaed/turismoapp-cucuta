@@ -60,7 +60,7 @@ class Site {
   final String shortName;
   final List<TagId> tags;
 
-  /// Imagen de referencia neutral; no corresponde al sitio real.
+  /// Foto del sitio real (Wikimedia Commons o Alcaldía; ver la fuente en sitios.json).
   final String image;
   final Localized imageAlt;
   final Localized description;

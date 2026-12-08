@@ -26,6 +26,12 @@ class HS {
   String get unfinished => _es ? 'Sin terminar' : 'Unfinished';
   String get clear => _es ? 'Borrar historial' : 'Clear history';
   String get cleared => _es ? 'Historial borrado' : 'History cleared';
+  String get clearConfirmTitle => _es ? '¿Borrar historial?' : 'Clear history?';
+  String get clearConfirmText => _es
+      ? 'Se borrarán todas las rutas y los sitios visitados guardados en este teléfono. Esta acción no se puede deshacer. Las insignias se conservan.'
+      : 'All routes and visited sites saved on this phone will be deleted. This cannot be undone. Badges are kept.';
+  String get clearConfirmCancel => _es ? 'Cancelar' : 'Cancel';
+  String get clearConfirmOk => _es ? 'Borrar' : 'Clear';
   String get visitedBadge => _es ? 'Visitado' : 'Visited';
   String get unavailable =>
       _es ? 'El historial no está disponible en este dispositivo.' : 'History is not available on this device.';
