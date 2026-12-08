@@ -1,0 +1,24 @@
+flowchart LR
+  subgraph TEL["Teléfono Android 7.0 o superior"]
+    direction TB
+    APK["TurismoApp 1.0.1<br/>APK Flutter"]
+    DB[("turismoapp_historial.db<br/>SQLite local")]
+    CA[("Caché de Firestore<br/>y catálogo empaquetado")]
+    GPS["GPS del teléfono"]
+    GMA["App Google Maps<br/>o navegador"]
+    APK --- DB
+    APK --- CA
+    APK --- GPS
+    APK -- "enlace" --> GMA
+  end
+  subgraph NUBE["Google Cloud · Firebase turismoapp-cucuta<br/>región southamerica-east1"]
+    direction TB
+    RU["Security Rules"]
+    FS[("Cloud Firestore")]
+    AU["Authentication anónima"]
+    RU -. "protege" .- FS
+  end
+  OSM["Servidores de teselas<br/>OpenStreetMap"]
+  APK -- "HTTPS" --> FS
+  APK -- "HTTPS" --> AU
+  APK -- "HTTPS" --> OSM

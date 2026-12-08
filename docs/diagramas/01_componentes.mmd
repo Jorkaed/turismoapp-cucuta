@@ -1,0 +1,29 @@
+flowchart TB
+  subgraph APP["App Flutter en el teléfono"]
+    direction TB
+    UI["Pantallas<br/>welcome · home · quiz · generating · my_route<br/>site_detail · explore · settings · history"]
+    ST["AppState<br/>estado, navegación y textos ES/EN"]
+    GR["GeneradorRutas<br/>motor de rutas (local)"]
+    SR["SitesRepository<br/>catálogo con caché"]
+    VH["VisitHistory<br/>historial en SQLite"]
+    UE["UsageEvents<br/>eventos anónimos"]
+    JS["assets/data/sitios.json<br/>catálogo empaquetado"]
+    MAIN["main.dart<br/>inicio de la app"]
+  end
+  subgraph FB["Firebase · turismoapp-cucuta (plan Spark)"]
+    FS[("Cloud Firestore<br/>sitios · etiquetas · eventos")]
+    AU["Firebase Authentication<br/>sesión anónima"]
+  end
+  OSM["OpenStreetMap<br/>teselas del mapa"]
+  GM["Google Maps<br/>Cómo llegar a pie"]
+  UI --> ST
+  ST --> GR
+  ST --> SR
+  ST --> VH
+  ST --> UE
+  SR -- "lee sitios" --> FS
+  SR -. "respaldo sin conexión" .-> JS
+  UE -- "crea eventos" --> FS
+  MAIN -- "signInAnonymously" --> AU
+  UI -- "flutter_map" --> OSM
+  ST -- "enlace externo" --> GM

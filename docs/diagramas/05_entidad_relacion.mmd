@@ -1,0 +1,31 @@
+erDiagram
+  sitio ||--o{ visita : "se registra en"
+  ruta |o--o{ visita : "agrupa"
+  sitio {
+    TEXT id PK
+    TEXT nombre
+    TEXT etiquetas
+  }
+  ruta {
+    INTEGER id PK
+    TEXT fecha_creacion
+    TEXT intereses
+    TEXT duracion
+    TEXT compania
+    TEXT ritmo
+    TEXT punto_partida
+    INTEGER paradas_planeadas
+    INTEGER completada
+    TEXT fecha_fin
+  }
+  visita {
+    INTEGER id PK
+    TEXT sitio_id FK
+    INTEGER ruta_id FK
+    TEXT fecha_hora
+    INTEGER orden
+  }
+  insignia {
+    TEXT id PK
+    TEXT fecha_desbloqueo
+  }

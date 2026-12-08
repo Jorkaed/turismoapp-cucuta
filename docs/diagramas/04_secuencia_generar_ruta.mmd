@@ -1,0 +1,28 @@
+sequenceDiagram
+  autonumber
+  actor V as Visitante
+  participant Q as QuizScreen
+  participant A as AppState
+  participant S as GeneratingScreen
+  participant G as Geolocator
+  participant M as GeneradorRutas
+  participant E as UsageEvents
+  participant F as Firestore
+  V->>Q: Responde las 5 preguntas y toca «Generar mi ruta»
+  Q->>A: quizNext() en la última pregunta
+  A->>E: log('ruta_solicitada')
+  E-)F: Crea documento en eventos
+  A-->>S: Muestra «Armando tu ruta»
+  S->>A: onGenerated() al terminar la animación
+  alt Sale desde «Mi ubicación actual»
+    A->>G: checkPermission y getCurrentPosition (máx. 6 s)
+    G-->>A: Coordenadas del teléfono
+    Note over A,G: Si se niega el permiso o falla,<br/>parte del Parque Santander
+  else Sale desde el Parque Santander
+    A->>A: Usa las coordenadas del parque
+  end
+  A->>M: generate(perfil, inicio, hora actual)
+  M-->>A: Ruta: hasta 6 paradas, orden, tiempos y motivos
+  A->>E: log('ruta_generada')
+  E-)F: Crea documento en eventos
+  A-->>V: Pantalla «Mi ruta» con mapa y paradas
