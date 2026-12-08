@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 
 import '../theme/app_theme.dart';
@@ -5,7 +6,8 @@ import '../theme/colors.dart';
 import 'logo.dart';
 
 /// En pantallas anchas (vista previa web) muestra la app dentro de un marco de
-/// teléfono, como el prototipo de Figma. En el teléfono ocupa toda la pantalla.
+/// teléfono, como el prototipo de Figma. En el teléfono (Android/iOS) siempre
+/// ocupa toda la pantalla, también si se gira.
 class PhoneFrame extends StatelessWidget {
   const PhoneFrame({super.key, required this.child, this.lightStatus = false});
   final Widget child;
@@ -18,7 +20,7 @@ class PhoneFrame extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final size = MediaQuery.sizeOf(context);
-    if (size.width < 500) return child;
+    if (!kIsWeb || size.width < 500) return child;
 
     const outerW = screenW + bezel * 2;
     const outerH = screenH + bezel * 2;
